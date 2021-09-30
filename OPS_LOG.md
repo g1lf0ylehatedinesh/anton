@@ -3,4 +3,5 @@
 ```log
 [2021-09-28 15:17 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2021-09-28 21:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2021-09-30 01:39 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
