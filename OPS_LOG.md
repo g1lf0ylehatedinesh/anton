@@ -16,4 +16,5 @@
 [2021-10-15 16:26 -0800] docs(ops): log thermal readings under full compression load
 [2021-10-15 20:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-10-15 21:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2021-10-22 00:55 -0800] docs(ops): log thermal readings under full compression load
 ```
