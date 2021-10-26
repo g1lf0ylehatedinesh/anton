@@ -19,4 +19,5 @@
 [2021-10-22 00:55 -0800] docs(ops): log thermal readings under full compression load
 [2021-10-22 02:11 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2021-10-25 00:32 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2021-10-25 23:13 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
