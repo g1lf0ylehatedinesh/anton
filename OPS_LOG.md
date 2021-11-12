@@ -22,4 +22,5 @@
 [2021-10-25 23:13 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2021-11-02 21:23 -0800] docs(ops): log thermal readings under full compression load
 [2021-11-05 19:23 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2021-11-12 03:29 -0800] refactor(monitor): strip bloated bash subshells
 ```
