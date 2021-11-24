@@ -23,4 +23,5 @@
 [2021-11-02 21:23 -0800] docs(ops): log thermal readings under full compression load
 [2021-11-05 19:23 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2021-11-12 03:29 -0800] refactor(monitor): strip bloated bash subshells
+[2021-11-24 15:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
