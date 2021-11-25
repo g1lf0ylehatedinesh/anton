@@ -25,4 +25,5 @@
 [2021-11-12 03:29 -0800] refactor(monitor): strip bloated bash subshells
 [2021-11-24 15:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2021-11-24 16:35 -0800] refactor(monitor): strip bloated bash subshells
+[2021-11-24 21:18 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
