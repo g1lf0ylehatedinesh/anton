@@ -29,4 +29,5 @@
 [2021-12-01 01:22 -0800] docs(ops): log thermal readings under full compression load
 [2021-12-01 19:27 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-12-04 22:58 -0800] refactor(monitor): strip bloated bash subshells
+[2021-12-06 19:57 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
