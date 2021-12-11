@@ -31,4 +31,5 @@
 [2021-12-04 22:58 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-06 19:57 -0800] chore(anton): calibrate coolant pump PWM curve
 [2021-12-09 03:14 -0800] refactor(monitor): strip bloated bash subshells
+[2021-12-10 20:23 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
