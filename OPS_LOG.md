@@ -33,4 +33,5 @@
 [2021-12-09 03:14 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-10 20:23 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-12-12 20:05 -0800] refactor(monitor): strip bloated bash subshells
+[2021-12-12 22:47 -0800] sec(pf): drop inbound AWS metadata probes
 ```
