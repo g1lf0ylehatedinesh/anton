@@ -35,4 +35,5 @@
 [2021-12-12 20:05 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-12 22:47 -0800] sec(pf): drop inbound AWS metadata probes
 [2021-12-14 22:47 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2021-12-15 03:52 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
