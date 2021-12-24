@@ -39,4 +39,5 @@
 [2021-12-15 17:08 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2021-12-15 20:40 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2021-12-22 22:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2021-12-24 01:32 -0800] refactor(monitor): strip bloated bash subshells
 ```
