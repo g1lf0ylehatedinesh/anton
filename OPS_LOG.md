@@ -48,4 +48,5 @@
 [2022-01-04 03:22 -0800] docs(ops): log thermal readings under full compression load
 [2022-01-04 19:45 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-01-04 21:45 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-01-04 23:44 -0800] sec(pf): drop inbound AWS metadata probes
 ```
