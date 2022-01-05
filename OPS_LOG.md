@@ -46,4 +46,5 @@
 [2021-12-31 20:54 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-31 23:42 -0800] docs(ops): log thermal readings under full compression load
 [2022-01-04 03:22 -0800] docs(ops): log thermal readings under full compression load
+[2022-01-04 19:45 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
