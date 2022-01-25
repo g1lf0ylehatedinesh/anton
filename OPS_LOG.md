@@ -51,4 +51,5 @@
 [2022-01-04 23:44 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-01-09 01:27 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-01-22 22:18 -0800] chore(anton): calibrate coolant pump PWM curve
+[2022-01-24 19:59 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
