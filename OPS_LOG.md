@@ -60,4 +60,5 @@
 [2022-02-05 19:44 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-02-05 23:30 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-02-14 01:37 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-02-17 14:44 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
