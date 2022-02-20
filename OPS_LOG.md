@@ -62,4 +62,5 @@
 [2022-02-14 01:37 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-02-17 14:44 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-02-20 15:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2022-02-20 15:59 -0800] refactor(monitor): strip bloated bash subshells
 ```
