@@ -65,4 +65,5 @@
 [2022-02-20 15:59 -0800] refactor(monitor): strip bloated bash subshells
 [2022-02-23 21:39 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-04 01:28 -0800] refactor(monitor): strip bloated bash subshells
+[2022-03-04 03:44 -0800] docs(ops): log thermal readings under full compression load
 ```
