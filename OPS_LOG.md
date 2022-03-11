@@ -68,4 +68,5 @@
 [2022-03-04 03:44 -0800] docs(ops): log thermal readings under full compression load
 [2022-03-05 02:44 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-09 17:43 -0800] refactor(monitor): strip bloated bash subshells
+[2022-03-11 00:25 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
