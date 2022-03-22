@@ -76,4 +76,5 @@
 [2022-03-13 16:46 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-03-13 22:56 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-03-16 20:34 -0800] refactor(monitor): strip bloated bash subshells
+[2022-03-21 21:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
