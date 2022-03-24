@@ -78,4 +78,5 @@
 [2022-03-16 20:34 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-21 21:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-03-21 23:14 -0800] refactor(monitor): strip bloated bash subshells
+[2022-03-23 19:54 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
