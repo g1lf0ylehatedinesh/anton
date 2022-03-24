@@ -80,4 +80,5 @@
 [2022-03-21 23:14 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-23 19:54 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-03-23 22:18 -0800] docs(ops): log thermal readings under full compression load
+[2022-03-24 02:34 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
