@@ -86,4 +86,5 @@
 [2022-03-24 19:40 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-03-26 02:57 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-03-30 01:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2022-03-30 03:02 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
