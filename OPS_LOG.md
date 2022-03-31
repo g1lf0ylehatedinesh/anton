@@ -88,4 +88,5 @@
 [2022-03-30 01:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-03-30 03:02 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-03-30 14:48 -0800] refactor(monitor): strip bloated bash subshells
+[2022-03-30 22:36 -0800] sec(pf): drop inbound AWS metadata probes
 ```
