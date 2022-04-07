@@ -91,4 +91,5 @@
 [2022-03-30 22:36 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-04-02 00:17 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-04-02 16:20 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2022-04-06 17:36 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
