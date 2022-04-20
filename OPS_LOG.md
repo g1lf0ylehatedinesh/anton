@@ -93,4 +93,5 @@
 [2022-04-02 16:20 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-04-06 17:36 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-04-07 22:05 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2022-04-19 22:24 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
