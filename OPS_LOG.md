@@ -98,4 +98,5 @@
 [2022-04-23 17:57 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-04-30 16:45 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-05-11 02:07 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-05-21 19:53 -0800] refactor(monitor): strip bloated bash subshells
 ```
