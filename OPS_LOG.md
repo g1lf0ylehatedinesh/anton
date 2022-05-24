@@ -100,4 +100,5 @@
 [2022-05-11 02:07 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-05-21 19:53 -0800] refactor(monitor): strip bloated bash subshells
 [2022-05-24 02:23 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2022-05-24 15:31 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
