@@ -105,4 +105,5 @@
 [2022-05-24 22:20 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-06-02 21:13 -0800] docs(ops): log thermal readings under full compression load
 [2022-06-03 17:02 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2022-06-07 01:25 -0800] refactor(monitor): strip bloated bash subshells
 ```
