@@ -107,4 +107,5 @@
 [2022-06-03 17:02 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-07 01:25 -0800] refactor(monitor): strip bloated bash subshells
 [2022-06-07 21:05 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2022-06-12 20:34 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
