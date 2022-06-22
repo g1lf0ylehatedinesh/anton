@@ -112,4 +112,5 @@
 [2022-06-21 00:20 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-06-21 16:45 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-21 16:52 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-06-21 19:25 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
