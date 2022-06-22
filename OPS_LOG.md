@@ -113,4 +113,5 @@
 [2022-06-21 16:45 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-21 16:52 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-06-21 19:25 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2022-06-22 00:17 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
