@@ -118,4 +118,5 @@
 [2022-06-22 22:39 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-06-22 23:57 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-06-27 03:02 -0800] refactor(monitor): strip bloated bash subshells
+[2022-06-27 23:12 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
