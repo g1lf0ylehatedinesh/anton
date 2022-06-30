@@ -120,4 +120,5 @@
 [2022-06-27 03:02 -0800] refactor(monitor): strip bloated bash subshells
 [2022-06-27 23:12 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-06-27 23:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2022-06-29 16:04 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
