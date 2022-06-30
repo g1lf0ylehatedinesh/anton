@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-09-28 15:17 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2021-09-28 21:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-09-30 01:39 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2021-10-04 14:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2022-06-27 23:12 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-06-27 23:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-29 16:04 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2022-06-29 17:49 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
