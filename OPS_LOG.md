@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-10-04 14:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2021-10-04 19:13 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2021-10-07 16:16 -0800] refactor(monitor): strip bloated bash subshells
 [2021-10-10 23:16 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2022-06-30 15:03 -0800] docs(ops): log thermal readings under full compression load
 [2022-06-30 23:29 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-07-06 02:54 -0800] refactor(monitor): strip bloated bash subshells
+[2022-07-06 16:33 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
