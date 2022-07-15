@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-10-12 19:26 -0800] refactor(monitor): strip bloated bash subshells
 [2021-10-12 21:50 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2021-10-15 02:34 -0800] sec(pf): drop inbound AWS metadata probes
 [2021-10-15 16:26 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2022-07-06 21:05 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-07-13 20:06 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-07-15 00:19 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-07-15 00:29 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
