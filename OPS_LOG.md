@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-10-15 02:34 -0800] sec(pf): drop inbound AWS metadata probes
 [2021-10-15 16:26 -0800] docs(ops): log thermal readings under full compression load
 [2021-10-15 20:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-10-15 21:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2022-07-15 00:19 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-07-15 00:29 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-07-15 00:37 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2022-07-18 22:11 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
