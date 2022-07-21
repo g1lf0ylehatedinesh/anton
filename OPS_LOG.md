@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-10-15 21:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2021-10-22 00:55 -0800] docs(ops): log thermal readings under full compression load
 [2021-10-22 02:11 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2021-10-25 00:32 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2022-07-18 22:11 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-07-20 02:51 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-07-20 02:58 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-07-20 17:43 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
