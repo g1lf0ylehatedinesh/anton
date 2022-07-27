@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-10-25 23:13 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2021-11-02 21:23 -0800] docs(ops): log thermal readings under full compression load
 [2021-11-05 19:23 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2021-11-12 03:29 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2022-07-20 19:26 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-07-20 23:58 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-07-21 14:51 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-07-26 17:56 -0800] refactor(monitor): strip bloated bash subshells
 ```
