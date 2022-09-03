@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-12-12 22:47 -0800] sec(pf): drop inbound AWS metadata probes
 [2021-12-14 22:47 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-12-15 03:52 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2021-12-15 17:08 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2022-09-02 03:32 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-09-02 20:09 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-09-02 21:46 -0800] refactor(monitor): strip bloated bash subshells
+[2022-09-02 23:50 -0800] refactor(monitor): strip bloated bash subshells
 ```
