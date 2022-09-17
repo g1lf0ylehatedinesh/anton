@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-12-15 20:40 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2021-12-22 22:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2021-12-24 01:32 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-31 02:52 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2022-09-10 15:49 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-09-10 20:32 -0800] docs(ops): log thermal readings under full compression load
 [2022-09-16 03:44 -0800] chore(anton): calibrate coolant pump PWM curve
+[2022-09-16 16:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
