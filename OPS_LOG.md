@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-12-31 02:52 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-31 03:57 -0800] chore(anton): calibrate coolant pump PWM curve
 [2021-12-31 19:23 -0800] chore(anton): calibrate coolant pump PWM curve
 [2021-12-31 20:54 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2022-09-16 16:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-09-16 19:29 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-09-19 00:21 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2022-09-22 19:54 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
