@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2021-12-31 20:54 -0800] refactor(monitor): strip bloated bash subshells
 [2021-12-31 23:42 -0800] docs(ops): log thermal readings under full compression load
 [2022-01-04 03:22 -0800] docs(ops): log thermal readings under full compression load
 [2022-01-04 19:45 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2022-09-22 19:54 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-09-22 22:12 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-09-23 15:04 -0800] sec(pf): drop inbound AWS metadata probes
+[2022-09-23 22:17 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
