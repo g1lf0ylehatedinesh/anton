@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-01-04 19:45 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-01-04 21:45 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-01-04 23:44 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-01-09 01:27 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2022-09-23 22:17 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-09-26 00:49 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-09-26 00:49 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2022-09-26 21:46 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
