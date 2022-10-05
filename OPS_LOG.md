@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-01-09 01:27 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-01-22 22:18 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-01-24 19:59 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-01-25 19:12 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2022-09-26 21:46 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-10-04 17:01 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-10-04 19:45 -0800] refactor(monitor): strip bloated bash subshells
+[2022-10-05 00:39 -0800] refactor(monitor): strip bloated bash subshells
 ```
