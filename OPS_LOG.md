@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-01-22 22:18 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-01-24 19:59 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-01-25 19:12 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-01-29 15:05 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2022-10-04 17:01 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-10-04 19:45 -0800] refactor(monitor): strip bloated bash subshells
 [2022-10-05 00:39 -0800] refactor(monitor): strip bloated bash subshells
+[2022-10-05 17:15 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
