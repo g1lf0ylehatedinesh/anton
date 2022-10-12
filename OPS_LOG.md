@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-01-31 15:02 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-02-05 15:25 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-02-05 19:44 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-02-05 23:30 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2022-10-06 03:53 -0800] docs(ops): log thermal readings under full compression load
 [2022-10-06 23:58 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-10-12 02:28 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2022-10-12 03:46 -0800] refactor(monitor): strip bloated bash subshells
 ```
