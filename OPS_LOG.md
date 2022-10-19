@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-02-17 14:44 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-02-20 15:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-02-20 15:59 -0800] refactor(monitor): strip bloated bash subshells
 [2022-02-23 21:39 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2022-10-13 22:11 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-10-17 17:39 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-10-17 22:53 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2022-10-18 19:09 -0800] refactor(monitor): strip bloated bash subshells
 ```
