@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-03-05 02:44 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-09 17:43 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-11 00:25 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-03-11 00:52 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2022-10-26 02:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-10-26 21:43 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-11-03 19:44 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2022-11-08 14:54 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
