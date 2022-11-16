@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-03-11 00:25 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-03-11 00:52 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-11 15:00 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-03-13 00:55 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2022-11-03 19:44 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-11-08 14:54 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-11-15 14:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2022-11-15 17:48 -0800] refactor(monitor): strip bloated bash subshells
 ```
