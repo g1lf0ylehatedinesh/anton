@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-03-13 22:56 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-03-16 20:34 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-21 21:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-03-21 23:14 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2022-11-21 20:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-11-21 20:16 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-11-21 22:34 -0800] docs(ops): log thermal readings under full compression load
+[2022-11-24 03:14 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
