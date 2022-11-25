@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-03-16 20:34 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-21 21:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-03-21 23:14 -0800] refactor(monitor): strip bloated bash subshells
 [2022-03-23 19:54 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2022-11-21 20:16 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-11-21 22:34 -0800] docs(ops): log thermal readings under full compression load
 [2022-11-24 03:14 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2022-11-25 02:47 -0800] refactor(monitor): strip bloated bash subshells
 ```
