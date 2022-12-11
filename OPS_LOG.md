@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-03-23 22:18 -0800] docs(ops): log thermal readings under full compression load
 [2022-03-24 02:34 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-03-24 17:41 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-03-24 17:56 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2022-11-30 19:26 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-12-01 17:03 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-12-06 19:27 -0800] docs(ops): log thermal readings under full compression load
+[2022-12-11 00:39 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
