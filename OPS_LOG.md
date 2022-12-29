@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-03-24 19:40 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-03-26 02:57 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-03-30 01:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-03-30 03:02 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2022-12-13 14:45 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-12-13 21:44 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-12-16 00:56 -0800] chore(anton): calibrate coolant pump PWM curve
+[2022-12-29 02:11 -0800] sec(pf): drop inbound AWS metadata probes
 ```
