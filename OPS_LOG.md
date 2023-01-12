@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-04-02 16:20 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-04-06 17:36 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-04-07 22:05 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-04-19 22:24 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2022-12-29 21:28 -0800] refactor(monitor): strip bloated bash subshells
 [2023-01-01 01:49 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-01-11 14:52 -0800] docs(ops): log thermal readings under full compression load
+[2023-01-11 19:24 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
