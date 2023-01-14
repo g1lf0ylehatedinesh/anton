@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-04-07 22:05 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-04-19 22:24 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-04-23 02:58 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-04-23 17:57 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2023-01-11 14:52 -0800] docs(ops): log thermal readings under full compression load
 [2023-01-11 19:24 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-01-13 02:39 -0800] docs(ops): log thermal readings under full compression load
+[2023-01-13 21:34 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
