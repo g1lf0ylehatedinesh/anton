@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-05-11 02:07 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-05-21 19:53 -0800] refactor(monitor): strip bloated bash subshells
 [2022-05-24 02:23 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-05-24 15:31 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2023-01-16 14:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-01-18 01:14 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-01-18 14:11 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2023-01-20 16:49 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
