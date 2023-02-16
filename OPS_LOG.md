@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-05-24 22:20 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-06-02 21:13 -0800] docs(ops): log thermal readings under full compression load
 [2022-06-03 17:02 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-07 01:25 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2023-01-27 03:40 -0800] refactor(monitor): strip bloated bash subshells
 [2023-01-27 15:35 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-02-16 00:13 -0800] docs(ops): log thermal readings under full compression load
+[2023-02-16 03:16 -0800] docs(ops): log thermal readings under full compression load
 ```
