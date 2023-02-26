@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-06-07 21:05 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-06-12 20:34 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-06-12 23:36 -0800] docs(ops): log thermal readings under full compression load
 [2022-06-21 00:20 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2023-02-20 02:59 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-02-20 16:51 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-02-25 20:44 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-02-25 21:27 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
