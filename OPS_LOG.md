@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-06-21 16:45 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-21 16:52 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-06-21 19:25 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-06-22 00:17 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2023-03-09 03:13 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-03-09 16:25 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-03-09 20:20 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2023-03-11 15:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
