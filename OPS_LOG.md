@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-06-27 23:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-06-29 16:04 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-06-29 17:49 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-06-29 21:43 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2023-03-14 20:15 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-03-14 21:31 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-03-17 17:06 -0800] docs(ops): log thermal readings under full compression load
+[2023-03-18 16:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
