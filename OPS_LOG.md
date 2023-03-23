@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-06-30 15:03 -0800] docs(ops): log thermal readings under full compression load
 [2022-06-30 23:29 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-07-06 02:54 -0800] refactor(monitor): strip bloated bash subshells
 [2022-07-06 16:33 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2023-03-21 22:32 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-03-22 00:18 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-03-22 01:46 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2023-03-22 19:15 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
