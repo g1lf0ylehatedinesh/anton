@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-07-15 00:29 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-07-15 00:37 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-07-18 22:11 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-07-20 02:51 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2023-04-09 21:34 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-04-13 17:57 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-04-18 16:18 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-04-18 21:26 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
