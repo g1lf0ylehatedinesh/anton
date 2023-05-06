@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-07-20 02:58 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-07-20 17:43 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-07-20 19:26 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-07-20 23:58 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2023-04-24 19:55 -0800] docs(ops): log thermal readings under full compression load
 [2023-05-01 23:41 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-05-05 19:57 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2023-05-05 23:32 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
