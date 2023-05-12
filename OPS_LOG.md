@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-07-20 23:58 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-07-21 14:51 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-07-26 17:56 -0800] refactor(monitor): strip bloated bash subshells
 [2022-07-26 23:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2023-05-05 23:32 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-05-09 03:14 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-05-11 03:18 -0800] sec(pf): drop inbound AWS metadata probes
+[2023-05-11 20:29 -0800] sec(pf): drop inbound AWS metadata probes
 ```
