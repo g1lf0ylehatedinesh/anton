@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-07-26 17:56 -0800] refactor(monitor): strip bloated bash subshells
 [2022-07-26 23:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-07-29 17:12 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-08-08 16:45 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2023-05-11 03:18 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-05-11 20:29 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-05-17 02:22 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2023-05-18 03:59 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
