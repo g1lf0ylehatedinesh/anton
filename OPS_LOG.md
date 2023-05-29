@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-08-08 16:45 -0800] refactor(monitor): strip bloated bash subshells
 [2022-08-16 00:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-08-16 03:19 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-08-16 22:55 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2023-05-18 03:59 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-05-19 23:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-05-23 17:06 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2023-05-29 14:56 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
