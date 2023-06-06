@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-08-16 00:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-08-16 03:19 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-08-16 22:55 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-08-17 01:08 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2023-05-19 23:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-05-23 17:06 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-05-29 14:56 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-06-05 20:00 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
