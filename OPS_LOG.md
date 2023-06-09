@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-08-17 01:08 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-08-23 15:23 -0800] docs(ops): log thermal readings under full compression load
 [2022-08-26 17:33 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-09-02 00:33 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2023-06-05 20:00 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-06-06 15:33 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-06-06 17:33 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-06-09 03:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
