@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-08-26 17:33 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-09-02 00:33 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-09-02 03:32 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-09-02 20:09 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2023-06-06 17:33 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-06-09 03:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-06-09 17:51 -0800] sec(pf): drop inbound AWS metadata probes
+[2023-06-09 17:52 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
