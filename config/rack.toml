@@ -1,0 +1,9 @@
+[cluster]
+name = "anton"
+location = "5230 Newell Rd - Server Closet"
+cloud_fallback = false
+
+[security]
+ssh_password_auth = false
+allow_dinesh_root = false
+zero_trust = true
