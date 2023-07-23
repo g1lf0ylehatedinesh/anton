@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-09-10 20:32 -0800] docs(ops): log thermal readings under full compression load
 [2022-09-16 03:44 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-09-16 16:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-09-16 19:29 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2023-07-08 20:04 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-07-22 01:50 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-07-22 03:39 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2023-07-22 20:09 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
