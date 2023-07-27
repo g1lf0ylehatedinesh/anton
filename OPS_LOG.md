@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-09-23 15:04 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-09-23 22:17 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-09-26 00:49 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-09-26 00:49 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2023-07-26 16:03 -0800] docs(ops): log thermal readings under full compression load
 [2023-07-26 19:28 -0800] refactor(monitor): strip bloated bash subshells
 [2023-07-27 02:59 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2023-07-27 15:31 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
