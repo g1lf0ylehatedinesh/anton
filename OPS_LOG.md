@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-09-26 00:49 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-09-26 00:49 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-09-26 21:46 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-10-04 17:01 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2023-07-27 02:59 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-07-27 15:31 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-07-27 16:36 -0800] docs(ops): log thermal readings under full compression load
+[2023-07-27 19:04 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
