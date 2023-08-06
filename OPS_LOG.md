@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-09-26 21:46 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-10-04 17:01 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-10-04 19:45 -0800] refactor(monitor): strip bloated bash subshells
 [2022-10-05 00:39 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2023-07-27 16:36 -0800] docs(ops): log thermal readings under full compression load
 [2023-07-27 19:04 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-08-03 22:28 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-08-06 00:23 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
