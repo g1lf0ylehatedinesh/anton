@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-05 00:39 -0800] refactor(monitor): strip bloated bash subshells
 [2022-10-05 17:15 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-10-05 20:23 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-10-06 03:53 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2023-08-06 00:23 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-08-06 03:39 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-08-06 15:11 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2023-08-06 21:38 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
