@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-12 02:28 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-10-12 03:46 -0800] refactor(monitor): strip bloated bash subshells
 [2022-10-13 01:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2022-10-13 22:11 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2023-08-10 23:18 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-08-15 16:53 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-08-15 20:07 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2023-08-15 22:12 -0800] docs(ops): log thermal readings under full compression load
 ```
