@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-20 22:02 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-10-26 02:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-10-26 21:43 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-11-03 19:44 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2023-08-30 03:27 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-08-30 15:57 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-09-03 00:21 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-09-08 02:08 -0800] refactor(monitor): strip bloated bash subshells
 ```
