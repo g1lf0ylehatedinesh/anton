@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-10-26 21:43 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-11-03 19:44 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2022-11-08 14:54 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-11-15 14:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2023-09-03 00:21 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-09-08 02:08 -0800] refactor(monitor): strip bloated bash subshells
 [2023-09-08 19:31 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2023-09-08 23:10 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
