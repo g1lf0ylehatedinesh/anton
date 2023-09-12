@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-11-15 17:48 -0800] refactor(monitor): strip bloated bash subshells
 [2022-11-20 03:51 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-11-20 22:03 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-11-21 20:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2023-09-09 20:11 -0800] refactor(monitor): strip bloated bash subshells
 [2023-09-09 23:22 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-09-11 00:20 -0800] chore(anton): calibrate coolant pump PWM curve
+[2023-09-11 19:02 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
