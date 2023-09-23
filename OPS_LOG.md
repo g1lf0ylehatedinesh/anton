@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-11-21 20:16 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-11-21 22:34 -0800] docs(ops): log thermal readings under full compression load
 [2022-11-24 03:14 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2022-11-25 02:47 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2023-09-13 17:52 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-09-22 00:50 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-09-22 02:29 -0800] sec(pf): drop inbound AWS metadata probes
+[2023-09-22 17:10 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
