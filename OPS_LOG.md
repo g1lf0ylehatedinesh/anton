@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-11-25 02:47 -0800] refactor(monitor): strip bloated bash subshells
 [2022-11-30 19:26 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2022-12-01 17:03 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2022-12-06 19:27 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2023-09-22 17:10 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-23 21:01 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-23 22:27 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2023-09-23 23:05 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
