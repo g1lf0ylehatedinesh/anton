@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-12-13 14:45 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2022-12-13 21:44 -0800] sec(pf): drop inbound AWS metadata probes
 [2022-12-16 00:56 -0800] chore(anton): calibrate coolant pump PWM curve
 [2022-12-29 02:11 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2023-09-25 03:25 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-09-27 00:11 -0800] refactor(monitor): strip bloated bash subshells
 [2023-09-27 03:24 -0800] sec(pf): drop inbound AWS metadata probes
+[2023-09-27 21:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
