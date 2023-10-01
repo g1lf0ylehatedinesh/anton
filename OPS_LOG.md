@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2022-12-29 14:48 -0800] docs(ops): log thermal readings under full compression load
 [2022-12-29 19:37 -0800] refactor(monitor): strip bloated bash subshells
 [2022-12-29 21:28 -0800] refactor(monitor): strip bloated bash subshells
 [2023-01-01 01:49 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2023-09-28 03:57 -0800] docs(ops): log thermal readings under full compression load
 [2023-09-29 00:49 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-29 23:33 -0800] chore(anton): calibrate coolant pump PWM curve
+[2023-09-30 16:13 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
