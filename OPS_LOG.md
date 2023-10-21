@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-01-13 02:39 -0800] docs(ops): log thermal readings under full compression load
 [2023-01-13 21:34 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-01-16 00:56 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-01-16 14:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2023-10-10 00:54 -0800] docs(ops): log thermal readings under full compression load
 [2023-10-16 17:35 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-10-16 20:16 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2023-10-20 22:57 -0800] docs(ops): log thermal readings under full compression load
 ```
