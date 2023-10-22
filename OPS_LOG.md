@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-01-16 14:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-01-18 01:14 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-01-18 14:11 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-01-20 16:49 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2023-10-20 22:57 -0800] docs(ops): log thermal readings under full compression load
 [2023-10-20 23:51 -0800] refactor(monitor): strip bloated bash subshells
 [2023-10-21 15:26 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2023-10-21 17:48 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
