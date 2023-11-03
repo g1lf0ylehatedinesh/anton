@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-01-27 15:35 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-02-16 00:13 -0800] docs(ops): log thermal readings under full compression load
 [2023-02-16 03:16 -0800] docs(ops): log thermal readings under full compression load
 [2023-02-20 02:59 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2023-10-25 03:26 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-10-25 14:28 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-11-03 00:53 -0800] docs(ops): log thermal readings under full compression load
+[2023-11-03 01:01 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
