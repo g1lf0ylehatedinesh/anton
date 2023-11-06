@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-02-20 02:59 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-02-20 16:51 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-02-25 20:44 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-02-25 21:27 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2023-11-03 01:01 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-11-03 21:01 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-11-03 21:01 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2023-11-05 20:09 -0800] sec(pf): drop inbound AWS metadata probes
 ```
