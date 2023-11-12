@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-03-09 16:25 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-03-09 20:20 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-03-11 15:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-03-11 16:08 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2023-11-07 19:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-11-07 20:03 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-11-07 21:50 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2023-11-12 02:38 -0800] sec(pf): drop inbound AWS metadata probes
 ```
