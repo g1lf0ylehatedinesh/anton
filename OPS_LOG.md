@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-03-14 20:15 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-03-14 21:31 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-03-17 17:06 -0800] docs(ops): log thermal readings under full compression load
 [2023-03-18 16:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2023-11-15 20:06 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-11-17 21:58 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-11-18 03:12 -0800] chore(anton): calibrate coolant pump PWM curve
+[2023-11-25 00:28 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
