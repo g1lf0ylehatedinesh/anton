@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-03-22 01:46 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-03-22 19:15 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-04-05 17:51 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-04-08 19:24 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2023-12-04 02:53 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-12-18 16:57 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-12-18 19:37 -0800] chore(anton): calibrate coolant pump PWM curve
+[2023-12-24 19:36 -0800] refactor(monitor): strip bloated bash subshells
 ```
