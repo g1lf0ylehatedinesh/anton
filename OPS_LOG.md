@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-04-08 19:24 -0800] docs(ops): log thermal readings under full compression load
 [2023-04-09 03:24 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-04-09 21:34 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-04-13 17:57 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2023-12-24 19:36 -0800] refactor(monitor): strip bloated bash subshells
 [2023-12-24 19:59 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-12-30 21:58 -0800] docs(ops): log thermal readings under full compression load
+[2023-12-31 00:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
