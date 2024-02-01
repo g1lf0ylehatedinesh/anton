@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-04-09 21:34 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-04-13 17:57 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-04-18 16:18 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-04-18 21:26 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2023-12-30 21:58 -0800] docs(ops): log thermal readings under full compression load
 [2023-12-31 00:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-01-04 00:12 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2024-01-31 23:44 -0800] sec(pf): drop inbound AWS metadata probes
 ```
