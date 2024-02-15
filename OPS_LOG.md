@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-05-09 03:14 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-05-11 03:18 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-05-11 20:29 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-05-17 02:22 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2024-02-11 22:59 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-02-12 17:17 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-02-14 14:17 -0800] sec(pf): drop inbound AWS metadata probes
+[2024-02-15 00:28 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
