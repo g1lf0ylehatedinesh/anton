@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-05-11 20:29 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-05-17 02:22 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-05-18 03:59 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-05-19 23:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2024-02-14 14:17 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-02-15 00:28 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-02-15 17:23 -0800] docs(ops): log thermal readings under full compression load
+[2024-02-17 19:00 -0800] docs(ops): log thermal readings under full compression load
 ```
