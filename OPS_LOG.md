@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-05-19 23:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-05-23 17:06 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-05-29 14:56 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-06-05 20:00 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2024-02-17 19:00 -0800] docs(ops): log thermal readings under full compression load
 [2024-02-17 21:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-02-23 21:58 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2024-03-04 20:10 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
