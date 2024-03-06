@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-06-06 15:33 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-06-06 17:33 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-06-09 03:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-06-09 17:51 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2024-03-06 00:19 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-03-06 03:59 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-03-06 14:43 -0800] sec(pf): drop inbound AWS metadata probes
+[2024-03-06 14:53 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
