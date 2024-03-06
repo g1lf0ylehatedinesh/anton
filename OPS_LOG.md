@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-06-05 20:00 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-06-06 15:33 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-06-06 17:33 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-06-09 03:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2024-03-04 20:10 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-03-06 00:19 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-03-06 03:59 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2024-03-06 14:43 -0800] sec(pf): drop inbound AWS metadata probes
 ```
