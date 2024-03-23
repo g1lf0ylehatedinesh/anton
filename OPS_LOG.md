@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-06-09 23:35 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-06-11 00:33 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-07-08 20:04 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-07-22 01:50 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2024-03-15 00:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-03-15 03:59 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-03-15 20:32 -0800] chore(anton): calibrate coolant pump PWM curve
+[2024-03-22 21:02 -0800] docs(ops): log thermal readings under full compression load
 ```
