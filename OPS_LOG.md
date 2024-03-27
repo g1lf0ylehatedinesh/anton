@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-07-22 01:50 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-07-22 03:39 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-07-22 20:09 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-07-22 21:02 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2024-03-22 21:02 -0800] docs(ops): log thermal readings under full compression load
 [2024-03-25 16:23 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-26 16:50 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2024-03-26 23:09 -0800] refactor(monitor): strip bloated bash subshells
 ```
