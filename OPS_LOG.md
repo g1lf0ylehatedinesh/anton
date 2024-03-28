@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-07-22 03:39 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-07-22 20:09 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-07-22 21:02 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-07-25 23:21 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2024-03-25 16:23 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-26 16:50 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-26 23:09 -0800] refactor(monitor): strip bloated bash subshells
+[2024-03-27 16:04 -0800] sec(pf): drop inbound AWS metadata probes
 ```
