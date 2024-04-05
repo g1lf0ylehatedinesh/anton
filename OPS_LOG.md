@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-07-26 16:03 -0800] docs(ops): log thermal readings under full compression load
 [2023-07-26 19:28 -0800] refactor(monitor): strip bloated bash subshells
 [2023-07-27 02:59 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-07-27 15:31 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2024-03-27 20:07 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-03-27 21:26 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-29 01:14 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2024-04-04 17:41 -0800] sec(pf): drop inbound AWS metadata probes
 ```
