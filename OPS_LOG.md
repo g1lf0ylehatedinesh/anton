@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-07-27 02:59 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-07-27 15:31 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-07-27 16:36 -0800] docs(ops): log thermal readings under full compression load
 [2023-07-27 19:04 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2024-03-29 01:14 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-04-04 17:41 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-04-04 23:18 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2024-04-11 03:39 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
