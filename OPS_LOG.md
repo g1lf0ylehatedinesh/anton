@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-08-06 21:38 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-08-10 01:58 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-08-10 23:18 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-08-15 16:53 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2024-04-22 22:18 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-04-25 03:07 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-04-25 17:40 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2024-04-30 02:02 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
