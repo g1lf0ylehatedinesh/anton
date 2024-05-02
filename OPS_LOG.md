@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-08-10 23:18 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-08-15 16:53 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-08-15 20:07 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-08-15 22:12 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2024-04-25 17:40 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-04-30 02:02 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-04-30 22:02 -0800] chore(anton): calibrate coolant pump PWM curve
+[2024-05-01 21:17 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
