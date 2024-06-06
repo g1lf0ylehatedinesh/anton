@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-08-30 15:57 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-09-03 00:21 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-09-08 02:08 -0800] refactor(monitor): strip bloated bash subshells
 [2023-09-08 19:31 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2024-06-04 01:30 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-06-04 16:26 -0800] refactor(monitor): strip bloated bash subshells
 [2024-06-04 17:29 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2024-06-06 00:04 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
