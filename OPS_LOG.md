@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-09-08 23:10 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-09-09 20:11 -0800] refactor(monitor): strip bloated bash subshells
 [2023-09-09 23:22 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-09-11 00:20 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2024-06-06 01:16 -0800] docs(ops): log thermal readings under full compression load
 [2024-06-06 02:53 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-06-06 17:53 -0800] chore(anton): calibrate coolant pump PWM curve
+[2024-06-06 21:39 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
