@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-09-11 00:20 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-09-11 19:02 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-09-13 17:52 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-09-22 00:50 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2024-06-06 21:39 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-06-10 19:28 -0800] docs(ops): log thermal readings under full compression load
 [2024-06-20 19:55 -0800] sec(pf): drop inbound AWS metadata probes
+[2024-06-26 01:18 -0800] refactor(monitor): strip bloated bash subshells
 ```
