@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-09-13 17:52 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-09-22 00:50 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-09-22 02:29 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-09-22 17:10 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2024-06-20 19:55 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-06-26 01:18 -0800] refactor(monitor): strip bloated bash subshells
 [2024-06-26 03:05 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2024-06-26 14:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
