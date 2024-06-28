@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-09-22 17:10 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-23 21:01 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-23 22:27 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-23 23:05 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2024-06-26 14:36 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-06-27 14:51 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-06-27 19:46 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2024-06-27 21:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
