@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-09-29 00:49 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-09-29 23:33 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-09-30 16:13 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-09-30 21:08 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2024-08-01 20:26 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-08-01 21:32 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-08-02 21:50 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2024-08-02 22:07 -0800] docs(ops): log thermal readings under full compression load
 ```
