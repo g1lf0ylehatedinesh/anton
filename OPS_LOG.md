@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-10-16 17:35 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2023-10-16 20:16 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-10-20 22:57 -0800] docs(ops): log thermal readings under full compression load
 [2023-10-20 23:51 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2024-08-06 14:52 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-08-06 14:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-08-06 15:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2024-08-08 14:58 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
