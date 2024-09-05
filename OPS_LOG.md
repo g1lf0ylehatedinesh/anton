@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-11-05 20:09 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-11-07 00:32 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-11-07 19:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2023-11-07 20:03 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2024-08-29 19:05 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-09-04 15:37 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-09-05 14:41 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2024-09-05 15:09 -0800] docs(ops): log thermal readings under full compression load
 ```
