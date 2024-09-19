@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-11-07 21:50 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-11-12 02:38 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-11-12 16:01 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-11-12 16:32 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2024-09-11 03:38 -0800] docs(ops): log thermal readings under full compression load
 [2024-09-11 14:32 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-09-19 01:38 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2024-09-19 02:21 -0800] sec(pf): drop inbound AWS metadata probes
 ```
