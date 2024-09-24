@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-11-12 16:32 -0800] sec(pf): drop inbound AWS metadata probes
 [2023-11-15 02:36 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-11-15 03:54 -0800] chore(anton): calibrate coolant pump PWM curve
 [2023-11-15 20:06 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2024-09-19 02:21 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-09-19 14:18 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-09-24 00:26 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2024-09-24 01:40 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
