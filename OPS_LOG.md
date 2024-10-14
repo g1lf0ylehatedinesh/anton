@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-11-25 14:24 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2023-12-03 14:15 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2023-12-04 02:53 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2023-12-18 16:57 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2024-10-04 23:05 -0800] docs(ops): log thermal readings under full compression load
 [2024-10-10 00:25 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-10-10 03:35 -0800] sec(pf): drop inbound AWS metadata probes
+[2024-10-14 00:15 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
