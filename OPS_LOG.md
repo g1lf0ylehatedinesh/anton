@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-12-24 19:59 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2023-12-30 21:58 -0800] docs(ops): log thermal readings under full compression load
 [2023-12-31 00:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-01-04 00:12 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2024-10-14 20:29 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-10-19 21:12 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-10-21 14:16 -0800] chore(anton): calibrate coolant pump PWM curve
+[2024-10-22 17:11 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
