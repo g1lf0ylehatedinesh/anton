@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-12-31 00:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-01-04 00:12 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-01-31 23:44 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-02-01 15:17 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2024-10-21 14:16 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-10-22 17:11 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-10-22 19:51 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2024-10-23 23:07 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
