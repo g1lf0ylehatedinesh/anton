@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-01-31 23:44 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-02-01 15:17 -0800] refactor(monitor): strip bloated bash subshells
 [2024-02-07 16:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-02-11 02:33 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2024-10-22 19:51 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-10-23 23:07 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-10-25 20:38 -0800] docs(ops): log thermal readings under full compression load
+[2024-10-25 21:34 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
