@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-02-15 17:23 -0800] docs(ops): log thermal readings under full compression load
 [2024-02-17 19:00 -0800] docs(ops): log thermal readings under full compression load
 [2024-02-17 21:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-02-23 21:58 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2024-11-11 23:01 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-11-22 00:42 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-11-22 14:48 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2024-11-22 15:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
