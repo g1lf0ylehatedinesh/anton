@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-02-14 14:17 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-02-15 00:28 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-02-15 17:23 -0800] docs(ops): log thermal readings under full compression load
 [2024-02-17 19:00 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2024-11-07 15:40 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-11-11 02:21 -0800] refactor(monitor): strip bloated bash subshells
 [2024-11-11 23:01 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2024-11-22 00:42 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
