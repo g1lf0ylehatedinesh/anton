@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-06 14:43 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-03-06 14:53 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-03-06 15:58 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-03-11 23:22 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2024-12-04 17:52 -0800] docs(ops): log thermal readings under full compression load
 [2024-12-04 20:05 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-12-13 15:00 -0800] refactor(monitor): strip bloated bash subshells
+[2024-12-13 20:28 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
