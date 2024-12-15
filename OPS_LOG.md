@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-11 23:22 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-03-15 00:30 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-03-15 03:59 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-03-15 20:32 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2024-12-13 20:28 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-12-13 21:25 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-12-14 01:19 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2024-12-14 19:25 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
