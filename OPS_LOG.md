@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-25 16:23 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-26 16:50 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-26 23:09 -0800] refactor(monitor): strip bloated bash subshells
 [2024-03-27 16:04 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2024-12-26 02:56 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-01-01 14:09 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-01-06 21:39 -0800] chore(anton): calibrate coolant pump PWM curve
+[2025-01-09 22:54 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
