@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-26 23:09 -0800] refactor(monitor): strip bloated bash subshells
 [2024-03-27 16:04 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-03-27 16:59 -0800] docs(ops): log thermal readings under full compression load
 [2024-03-27 20:07 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2025-01-06 21:39 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-01-09 22:54 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-01-19 14:14 -0800] docs(ops): log thermal readings under full compression load
+[2025-01-29 19:20 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
