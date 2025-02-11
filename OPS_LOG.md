@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-27 20:07 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-03-27 21:26 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-03-29 01:14 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-04-04 17:41 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2025-01-29 19:20 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-02-05 23:16 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-02-06 20:45 -0800] chore(anton): calibrate coolant pump PWM curve
+[2025-02-10 20:27 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
