@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-04-11 03:39 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-04-17 01:57 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-04-21 19:46 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-04-22 01:42 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2025-02-13 20:56 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-02-14 00:10 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-02-14 01:06 -0800] refactor(monitor): strip bloated bash subshells
+[2025-02-14 21:40 -0800] sec(pf): drop inbound AWS metadata probes
 ```
