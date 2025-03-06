@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-05-21 16:42 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-05-21 20:31 -0800] docs(ops): log thermal readings under full compression load
 [2024-05-31 17:39 -0800] docs(ops): log thermal readings under full compression load
 [2024-06-04 01:12 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2025-03-03 16:26 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-03-06 14:19 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-03-06 14:37 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2025-03-06 15:38 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
