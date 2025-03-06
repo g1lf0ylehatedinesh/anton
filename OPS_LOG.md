@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-05-21 16:11 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-05-21 16:42 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-05-21 20:31 -0800] docs(ops): log thermal readings under full compression load
 [2024-05-31 17:39 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2025-03-03 14:30 -0800] refactor(monitor): strip bloated bash subshells
 [2025-03-03 16:26 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-03-06 14:19 -0800] chore(anton): calibrate coolant pump PWM curve
+[2025-03-06 14:37 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
