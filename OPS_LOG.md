@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-04 01:12 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-06-04 01:30 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-06-04 16:26 -0800] refactor(monitor): strip bloated bash subshells
 [2024-06-04 17:29 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2025-03-06 15:38 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-03-06 21:55 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-03-06 23:33 -0800] refactor(monitor): strip bloated bash subshells
+[2025-03-07 01:57 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
