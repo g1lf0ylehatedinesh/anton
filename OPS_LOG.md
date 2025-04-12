@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-27 21:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-06-28 16:04 -0800] docs(ops): log thermal readings under full compression load
 [2024-06-28 19:25 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-06-28 21:27 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2025-04-09 03:28 -0800] docs(ops): log thermal readings under full compression load
 [2025-04-09 19:22 -0800] refactor(monitor): strip bloated bash subshells
 [2025-04-11 00:08 -0800] docs(ops): log thermal readings under full compression load
+[2025-04-11 17:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
