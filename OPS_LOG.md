@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-07-02 22:23 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-07-17 01:44 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-07-22 03:55 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-07-29 01:44 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2025-04-11 21:01 -0800] refactor(monitor): strip bloated bash subshells
 [2025-04-11 21:09 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-04-11 23:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2025-04-12 00:55 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
