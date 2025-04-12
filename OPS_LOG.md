@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-06-28 16:04 -0800] docs(ops): log thermal readings under full compression load
 [2024-06-28 19:25 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-06-28 21:27 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-07-02 22:23 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2025-04-09 19:22 -0800] refactor(monitor): strip bloated bash subshells
 [2025-04-11 00:08 -0800] docs(ops): log thermal readings under full compression load
 [2025-04-11 17:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2025-04-11 21:01 -0800] refactor(monitor): strip bloated bash subshells
 ```
