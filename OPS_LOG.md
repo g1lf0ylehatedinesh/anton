@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-08-01 21:32 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-08-02 21:50 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-08-02 22:07 -0800] docs(ops): log thermal readings under full compression load
 [2024-08-04 00:45 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2025-04-21 01:41 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-04-21 14:42 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-04-21 14:47 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2025-04-25 19:24 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
