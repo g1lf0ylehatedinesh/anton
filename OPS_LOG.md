@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-08-02 22:07 -0800] docs(ops): log thermal readings under full compression load
 [2024-08-04 00:45 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-08-06 02:25 -0800] refactor(monitor): strip bloated bash subshells
 [2024-08-06 14:52 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2025-04-21 14:47 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-04-25 19:24 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-04-28 02:58 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2025-04-28 14:33 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
