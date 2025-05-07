@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-08-08 14:58 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-08-08 17:17 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-08-08 22:32 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-08-12 14:43 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2025-05-01 14:07 -0800] docs(ops): log thermal readings under full compression load
 [2025-05-01 20:54 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-05-03 15:42 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2025-05-07 01:46 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
