@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-08-29 19:05 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-09-04 15:37 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-09-05 14:41 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-09-05 15:09 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2025-06-15 23:03 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-06-18 17:13 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-06-20 03:54 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2025-06-20 14:18 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
