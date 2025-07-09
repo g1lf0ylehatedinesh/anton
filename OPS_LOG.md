@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-09-05 15:09 -0800] docs(ops): log thermal readings under full compression load
 [2024-09-11 03:38 -0800] docs(ops): log thermal readings under full compression load
 [2024-09-11 14:32 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-09-19 01:38 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2025-06-20 14:18 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-06-20 16:51 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-06-27 17:44 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2025-07-08 17:53 -0800] sec(pf): drop inbound AWS metadata probes
 ```
