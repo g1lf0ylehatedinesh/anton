@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-09-30 23:17 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-10-04 02:00 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-10-04 23:05 -0800] docs(ops): log thermal readings under full compression load
 [2024-10-10 00:25 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2025-07-28 01:03 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-07-28 19:09 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-07-28 20:19 -0800] docs(ops): log thermal readings under full compression load
+[2025-07-28 20:35 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
