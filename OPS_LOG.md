@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-10-14 19:55 -0800] docs(ops): log thermal readings under full compression load
 [2024-10-14 20:01 -0800] docs(ops): log thermal readings under full compression load
 [2024-10-14 20:29 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-10-19 21:12 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2025-07-30 23:42 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-08-02 20:53 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-08-06 20:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2025-08-07 23:52 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
