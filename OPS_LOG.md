@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-10-19 21:12 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-10-21 14:16 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-10-22 17:11 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-10-22 19:51 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2025-08-07 23:52 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-08-12 20:34 -0800] refactor(monitor): strip bloated bash subshells
 [2025-08-26 00:52 -0800] chore(anton): calibrate coolant pump PWM curve
+[2025-08-26 01:10 -0800] refactor(monitor): strip bloated bash subshells
 ```
