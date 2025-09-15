@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-03 02:32 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-11-03 15:17 -0800] refactor(monitor): strip bloated bash subshells
 [2024-11-07 00:24 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-11-07 15:40 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2025-09-04 19:03 -0800] refactor(monitor): strip bloated bash subshells
 [2025-09-10 00:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-09-15 01:39 -0800] sec(pf): drop inbound AWS metadata probes
+[2025-09-15 03:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
