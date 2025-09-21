@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-03 15:17 -0800] refactor(monitor): strip bloated bash subshells
 [2024-11-07 00:24 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2024-11-07 15:40 -0800] sec(pf): drop inbound AWS metadata probes
 [2024-11-11 02:21 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2025-09-10 00:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-09-15 01:39 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-09-15 03:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2025-09-21 14:35 -0800] docs(ops): log thermal readings under full compression load
 ```
