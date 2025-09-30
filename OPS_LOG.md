@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-11 02:21 -0800] refactor(monitor): strip bloated bash subshells
 [2024-11-11 23:01 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2024-11-22 00:42 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-11-22 14:48 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2025-09-21 14:35 -0800] docs(ops): log thermal readings under full compression load
 [2025-09-21 22:35 -0800] refactor(monitor): strip bloated bash subshells
 [2025-09-29 15:55 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2025-09-29 16:10 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
