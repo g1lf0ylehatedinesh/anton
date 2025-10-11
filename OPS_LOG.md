@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-22 00:42 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-11-22 14:48 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-11-22 15:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-11-30 02:58 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2025-09-29 15:55 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-09-29 16:10 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-10-10 02:56 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2025-10-10 23:49 -0800] sec(pf): drop inbound AWS metadata probes
 ```
