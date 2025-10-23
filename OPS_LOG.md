@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-22 15:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2024-11-30 02:58 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2024-12-02 16:50 -0800] refactor(monitor): strip bloated bash subshells
 [2024-12-03 23:30 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2025-10-10 02:56 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-10-10 23:49 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-10-20 02:56 -0800] refactor(monitor): strip bloated bash subshells
+[2025-10-23 00:33 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
