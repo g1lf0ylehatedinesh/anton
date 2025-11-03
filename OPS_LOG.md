@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-12-04 20:05 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2024-12-13 15:00 -0800] refactor(monitor): strip bloated bash subshells
 [2024-12-13 20:28 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2024-12-13 21:25 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2025-10-23 20:40 -0800] refactor(monitor): strip bloated bash subshells
 [2025-10-29 00:40 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-11-02 03:54 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2025-11-02 19:04 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
