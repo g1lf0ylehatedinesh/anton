@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-12-14 21:26 -0800] chore(anton): calibrate coolant pump PWM curve
 [2024-12-26 02:56 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-01-01 14:09 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-01-06 21:39 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2025-11-05 21:38 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-11-07 16:10 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-11-14 00:36 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2025-11-17 01:33 -0800] docs(ops): log thermal readings under full compression load
 ```
