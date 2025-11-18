@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-12-26 02:56 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-01-01 14:09 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-01-06 21:39 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-01-09 22:54 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2025-11-07 16:10 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-11-14 00:36 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-11-17 01:33 -0800] docs(ops): log thermal readings under full compression load
+[2025-11-17 16:48 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
