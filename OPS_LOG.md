@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-06 20:45 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-02-10 20:27 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-02-12 22:23 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-02-13 20:56 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2025-12-05 21:39 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-12-10 15:10 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-10 23:24 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2025-12-11 03:25 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
