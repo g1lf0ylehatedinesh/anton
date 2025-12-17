@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-14 00:10 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-02-14 01:06 -0800] refactor(monitor): strip bloated bash subshells
 [2025-02-14 21:40 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-02-21 16:10 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2025-12-11 14:20 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-12-11 16:48 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-17 03:09 -0800] sec(pf): drop inbound AWS metadata probes
+[2025-12-17 03:13 -0800] sec(pf): drop inbound AWS metadata probes
 ```
