@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-14 21:40 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-02-21 16:10 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-02-22 19:54 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-02-22 20:35 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2025-12-17 03:09 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-12-17 03:13 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-12-17 03:15 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2025-12-17 14:31 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
