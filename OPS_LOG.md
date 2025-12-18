@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-22 19:54 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-02-22 20:35 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-02-22 22:14 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-02-24 02:33 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2025-12-17 03:15 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-12-17 14:31 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-12-17 14:47 -0800] chore(anton): calibrate coolant pump PWM curve
+[2025-12-18 01:33 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
