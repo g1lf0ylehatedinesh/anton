@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-25 01:25 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-02-27 23:15 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-03-03 14:30 -0800] refactor(monitor): strip bloated bash subshells
 [2025-03-03 16:26 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2025-12-18 03:30 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-18 14:06 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-18 20:16 -0800] chore(anton): calibrate coolant pump PWM curve
+[2025-12-18 22:37 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
