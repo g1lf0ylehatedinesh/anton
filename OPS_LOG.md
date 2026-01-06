@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-03-03 14:30 -0800] refactor(monitor): strip bloated bash subshells
 [2025-03-03 16:26 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-03-06 14:19 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-03-06 14:37 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2025-12-18 20:16 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-18 22:37 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-01-05 19:26 -0800] refactor(monitor): strip bloated bash subshells
+[2026-01-06 01:26 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
