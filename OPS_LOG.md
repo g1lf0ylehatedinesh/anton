@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-03-06 14:19 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-03-06 14:37 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-03-06 15:38 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-03-06 21:55 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2026-01-05 19:26 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-06 01:26 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-01-06 17:10 -0800] refactor(monitor): strip bloated bash subshells
+[2026-01-06 21:52 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
