@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-03-07 20:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-03-07 22:48 -0800] docs(ops): log thermal readings under full compression load
 [2025-03-12 01:58 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-03-12 20:03 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2026-01-07 20:51 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-01-07 22:21 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-01-12 15:42 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2026-01-13 02:41 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
