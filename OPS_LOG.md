@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-03-19 17:23 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-04-03 23:48 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-04-04 14:41 -0800] docs(ops): log thermal readings under full compression load
 [2025-04-04 17:23 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2026-01-14 20:55 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-01-16 01:30 -0800] docs(ops): log thermal readings under full compression load
 [2026-01-16 20:03 -0800] sec(pf): drop inbound AWS metadata probes
+[2026-01-20 03:21 -0800] docs(ops): log thermal readings under full compression load
 ```
