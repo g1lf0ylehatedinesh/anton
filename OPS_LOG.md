@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-04 14:41 -0800] docs(ops): log thermal readings under full compression load
 [2025-04-04 17:23 -0800] refactor(monitor): strip bloated bash subshells
 [2025-04-07 16:43 -0800] refactor(monitor): strip bloated bash subshells
 [2025-04-07 22:27 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2026-01-16 20:03 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-01-20 03:21 -0800] docs(ops): log thermal readings under full compression load
 [2026-01-21 17:55 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2026-01-21 22:47 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
