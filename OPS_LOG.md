@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-11 17:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-04-11 21:01 -0800] refactor(monitor): strip bloated bash subshells
 [2025-04-11 21:09 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-04-11 23:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2026-01-30 00:54 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-01-30 03:04 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-30 16:01 -0800] chore(anton): calibrate coolant pump PWM curve
+[2026-01-30 19:31 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
