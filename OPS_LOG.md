@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-11 21:09 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-04-11 23:28 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-04-12 00:55 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-04-12 19:10 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2026-01-30 16:01 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-01-30 19:31 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-02-01 15:04 -0800] docs(ops): log thermal readings under full compression load
+[2026-02-08 21:00 -0800] refactor(monitor): strip bloated bash subshells
 ```
