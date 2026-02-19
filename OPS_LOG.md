@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-28 16:01 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-04-28 19:29 -0800] refactor(monitor): strip bloated bash subshells
 [2025-05-01 14:07 -0800] docs(ops): log thermal readings under full compression load
 [2025-05-01 20:54 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2026-02-11 23:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-02-11 23:29 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-02-12 19:51 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2026-02-19 14:41 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
