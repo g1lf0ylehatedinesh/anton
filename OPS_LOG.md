@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-14 03:52 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-05-16 15:22 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-05-25 02:23 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-05-25 15:47 -0800] fix(ups): handle brownout failover without dropping BGP session
@@ -121,4 +120,5 @@
 [2026-02-28 16:52 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-03-09 17:15 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-03-10 21:16 -0800] docs(ops): log thermal readings under full compression load
+[2026-03-16 02:13 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
