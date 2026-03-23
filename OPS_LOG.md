@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-25 15:47 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-05-25 22:09 -0800] refactor(monitor): strip bloated bash subshells
 [2025-05-29 02:16 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-05-29 22:51 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2026-03-16 02:13 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-03-16 16:19 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-03-18 22:16 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2026-03-22 16:47 -0800] revert: undo unauthorized crontab edit by @dinesh
 ```
