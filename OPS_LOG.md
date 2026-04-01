@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-06-20 03:54 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-06-20 14:18 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-06-20 16:51 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-06-27 17:44 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2026-03-22 21:32 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-03-31 02:09 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-03-31 17:22 -0800] refactor(monitor): strip bloated bash subshells
+[2026-04-01 02:41 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
