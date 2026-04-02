@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-06-20 16:51 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-06-27 17:44 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-07-08 17:53 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-07-10 01:19 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2026-03-31 17:22 -0800] refactor(monitor): strip bloated bash subshells
 [2026-04-01 02:41 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-04-01 15:55 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2026-04-01 22:33 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
