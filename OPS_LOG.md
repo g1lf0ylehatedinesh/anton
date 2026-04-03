@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-10 01:26 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-07-11 14:40 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-07-11 19:24 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-07-21 17:34 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2026-04-01 22:37 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-04-03 02:05 -0800] refactor(monitor): strip bloated bash subshells
 [2026-04-03 03:32 -0800] docs(ops): log thermal readings under full compression load
+[2026-04-03 15:32 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
