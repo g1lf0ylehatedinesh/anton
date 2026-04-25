@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-28 19:09 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-07-28 20:19 -0800] docs(ops): log thermal readings under full compression load
 [2025-07-28 20:35 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-07-29 02:41 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2026-04-08 16:42 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-04-19 14:51 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-04-24 00:03 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2026-04-24 20:46 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
