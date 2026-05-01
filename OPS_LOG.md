@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-07-29 02:41 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2025-07-30 17:58 -0800] refactor(monitor): strip bloated bash subshells
 [2025-07-30 23:42 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-08-02 20:53 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2026-04-24 20:46 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-04-24 22:13 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-04-28 00:38 -0800] docs(ops): log thermal readings under full compression load
+[2026-04-30 20:48 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
