@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-08-12 20:34 -0800] refactor(monitor): strip bloated bash subshells
 [2025-08-26 00:52 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-08-26 01:10 -0800] refactor(monitor): strip bloated bash subshells
 [2025-08-29 00:51 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2026-05-02 19:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-05-02 20:49 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-05-02 21:51 -0800] docs(ops): log thermal readings under full compression load
+[2026-05-09 00:25 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
