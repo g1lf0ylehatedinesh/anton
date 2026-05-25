@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-08-26 01:10 -0800] refactor(monitor): strip bloated bash subshells
 [2025-08-29 00:51 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-09-03 02:25 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-09-04 03:47 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2026-05-02 21:51 -0800] docs(ops): log thermal readings under full compression load
 [2026-05-09 00:25 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-05-12 03:43 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2026-05-25 14:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
