@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-09-04 03:47 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-09-04 19:03 -0800] refactor(monitor): strip bloated bash subshells
 [2025-09-10 00:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-09-15 01:39 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2026-05-25 14:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-05-26 20:29 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-05-26 22:07 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2026-05-26 23:48 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
