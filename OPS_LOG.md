@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-09-10 00:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-09-15 01:39 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-09-15 03:53 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-09-21 14:35 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2026-05-26 22:07 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-05-26 23:48 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-06-03 01:04 -0800] refactor(monitor): strip bloated bash subshells
+[2026-06-03 16:30 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
