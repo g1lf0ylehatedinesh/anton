@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-09-21 14:35 -0800] docs(ops): log thermal readings under full compression load
 [2025-09-21 22:35 -0800] refactor(monitor): strip bloated bash subshells
 [2025-09-29 15:55 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-09-29 16:10 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2026-06-03 16:30 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-06-03 19:03 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-06-10 17:31 -0800] docs(ops): log thermal readings under full compression load
+[2026-06-10 20:12 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
