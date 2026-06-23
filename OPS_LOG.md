@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-09-29 16:10 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-10-10 02:56 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-10-10 23:49 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-10-20 02:56 -0800] refactor(monitor): strip bloated bash subshells
@@ -121,4 +120,5 @@
 [2026-06-10 20:12 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-06-19 15:43 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-06-22 01:46 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
+[2026-06-22 22:56 -0800] sec(pf): drop inbound AWS metadata probes
 ```
