@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-11-03 22:38 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-11-05 02:43 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-11-05 21:38 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-11-07 16:10 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2026-07-02 03:11 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-07-06 22:25 -0800] docs(ops): log thermal readings under full compression load
 [2026-07-18 01:10 -0800] refactor(monitor): strip bloated bash subshells
+[2026-07-28 01:14 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
