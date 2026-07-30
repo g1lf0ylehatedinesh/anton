@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-11-17 16:48 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2025-11-18 01:44 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-11-22 15:26 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2025-11-22 23:57 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2026-07-29 23:46 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-07-30 01:12 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-07-30 01:53 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2026-07-30 02:12 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
