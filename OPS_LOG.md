@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-12-10 23:24 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-12-11 03:25 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-12-11 14:20 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2025-12-11 16:48 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2026-08-12 23:56 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-08-14 00:40 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-08-14 15:56 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2026-08-19 23:43 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
