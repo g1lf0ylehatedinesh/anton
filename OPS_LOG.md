@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-12-11 16:48 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-17 03:09 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-12-17 03:13 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-12-17 03:15 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2026-08-19 23:43 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-08-20 19:23 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-08-25 15:53 -0800] refactor(monitor): strip bloated bash subshells
+[2026-08-31 17:46 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
