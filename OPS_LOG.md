@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-12-17 03:13 -0800] sec(pf): drop inbound AWS metadata probes
 [2025-12-17 03:15 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2025-12-17 14:31 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2025-12-17 14:47 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2026-08-25 15:53 -0800] refactor(monitor): strip bloated bash subshells
 [2026-08-31 17:46 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-09-03 00:48 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2026-09-03 23:12 -0800] sec(pf): drop inbound AWS metadata probes
 ```
