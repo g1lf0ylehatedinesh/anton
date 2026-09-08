@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-12-18 03:30 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-18 14:06 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-18 20:16 -0800] chore(anton): calibrate coolant pump PWM curve
 [2025-12-18 22:37 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2026-09-05 03:00 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-09-05 14:31 -0800] docs(ops): log thermal readings under full compression load
 [2026-09-05 14:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2026-09-08 14:42 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
