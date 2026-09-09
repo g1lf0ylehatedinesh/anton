@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-05 19:26 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-06 01:26 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-01-06 17:10 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-06 21:52 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2026-09-08 16:23 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-09-08 16:41 -0800] docs(ops): log thermal readings under full compression load
 [2026-09-08 20:41 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
+[2026-09-08 20:51 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
