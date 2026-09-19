@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-07 16:17 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-07 19:03 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-01-07 19:22 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-01-07 20:51 -0800] revert: undo unauthorized crontab edit by @dinesh
@@ -121,4 +120,5 @@
 [2026-09-18 03:24 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-09-18 03:41 -0800] refactor(monitor): strip bloated bash subshells
 [2026-09-18 17:44 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2026-09-18 19:17 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
