@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-13 02:41 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-01-13 17:14 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-01-14 20:55 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-01-16 01:30 -0800] docs(ops): log thermal readings under full compression load
@@ -121,4 +120,5 @@
 [2026-09-26 21:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-09-26 21:41 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-09-26 22:17 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2026-09-26 22:25 -0800] fix(ups): handle brownout failover without dropping BGP session
 ```
