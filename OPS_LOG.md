@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-12 15:42 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-01-13 02:41 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-01-13 17:14 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-01-14 20:55 -0800] sec(pf): drop inbound AWS metadata probes
@@ -121,4 +120,5 @@
 [2026-09-26 20:23 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-09-26 21:08 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-09-26 21:41 -0800] sec(pf): drop inbound AWS metadata probes
+[2026-09-26 22:17 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
