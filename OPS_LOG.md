@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-16 01:30 -0800] docs(ops): log thermal readings under full compression load
 [2026-01-16 20:03 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-01-20 03:21 -0800] docs(ops): log thermal readings under full compression load
 [2026-01-21 17:55 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2026-09-26 22:25 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-09-28 14:52 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-09-28 16:34 -0800] sec(pf): drop inbound AWS metadata probes
+[2026-09-28 23:01 -0800] chore(anton): calibrate coolant pump PWM curve
 ```
