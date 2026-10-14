@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-21 22:57 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-01-28 00:22 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-01-28 21:20 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-30 00:54 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
@@ -121,4 +120,5 @@
 [2026-09-29 03:37 -0800] sec(pf): drop inbound AWS metadata probes
 [2026-09-29 20:05 -0800] fix(ups): handle brownout failover without dropping BGP session
 [2026-09-29 21:42 -0800] revert: undo unauthorized crontab edit by @dinesh
+[2026-10-13 22:17 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 ```
