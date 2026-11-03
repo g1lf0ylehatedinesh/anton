@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-30 00:54 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-01-30 03:04 -0800] refactor(monitor): strip bloated bash subshells
 [2026-01-30 16:01 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-01-30 19:31 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2026-10-13 22:17 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
 [2026-10-19 16:59 -0800] docs(ops): log thermal readings under full compression load
 [2026-10-24 20:49 -0800] chore(anton): calibrate coolant pump PWM curve
+[2026-11-02 16:06 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 ```
