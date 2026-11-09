@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-01-30 19:31 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-02-01 15:04 -0800] docs(ops): log thermal readings under full compression load
 [2026-02-08 21:00 -0800] refactor(monitor): strip bloated bash subshells
 [2026-02-10 00:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
@@ -121,4 +120,5 @@
 [2026-11-02 16:06 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-11-07 03:37 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-11-07 19:17 -0800] fix(ups): handle brownout failover without dropping BGP session
+[2026-11-09 01:19 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 ```
