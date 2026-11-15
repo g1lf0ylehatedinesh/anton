@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-02-10 00:50 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-02-10 19:59 -0800] refactor(monitor): strip bloated bash subshells
 [2026-02-10 20:08 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-02-11 00:52 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
@@ -121,4 +120,5 @@
 [2026-11-09 01:19 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-11-09 03:55 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 [2026-11-09 23:53 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
+[2026-11-14 16:57 -0800] refactor(monitor): strip bloated bash subshells
 ```
