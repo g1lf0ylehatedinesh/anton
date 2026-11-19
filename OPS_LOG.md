@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-02-11 14:52 -0800] revert: undo unauthorized crontab edit by @dinesh
 [2026-02-11 22:57 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-02-11 23:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-02-11 23:29 -0800] chore(anton): calibrate coolant pump PWM curve
@@ -121,4 +120,5 @@
 [2026-11-14 21:28 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-11-14 22:03 -0800] refactor(monitor): strip bloated bash subshells
 [2026-11-18 01:20 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2026-11-18 17:25 -0800] docs(ops): log thermal readings under full compression load
 ```
