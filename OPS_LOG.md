@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-02-11 23:08 -0800] sec(ssh): disable weak ciphers and rotate ed25519 host keys
 [2026-02-11 23:29 -0800] chore(anton): calibrate coolant pump PWM curve
 [2026-02-12 19:51 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-02-19 14:41 -0800] infra(rack): isolate VLAN 42 from Dinesh's workstation
@@ -121,4 +120,5 @@
 [2026-11-18 01:20 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
 [2026-11-18 17:25 -0800] docs(ops): log thermal readings under full compression load
 [2026-11-18 23:10 -0800] chore(zfs): verify weekly scrub checksums across NVMe mirror
+[2026-11-21 01:10 -0800] perf(kernel): tune vm.swappiness=1 and net.core.somaxconn
 ```
