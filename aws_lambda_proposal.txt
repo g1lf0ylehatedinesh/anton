@@ -1,0 +1,1 @@
+Proposal by Dinesh: replace bare-metal Anton rack with AWS Lambda + DynamoDB.
