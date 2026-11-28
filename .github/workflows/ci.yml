@@ -1,0 +1,12 @@
+name: Anton Bare-Metal Check
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax check & run telemetry
+        run: |
+          bash -n anton_monitor.sh
+          chmod +x anton_monitor.sh
+          ./anton_monitor.sh
